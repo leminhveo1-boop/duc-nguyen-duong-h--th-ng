@@ -1,0 +1,83 @@
+# Content Pillars — Đức Nguyên Đường
+# Version: v1.0
+# Created: 2026-04-10
+# Purpose: 5 trụ cột nội dung cho Fanpage / Facebook Đức Nguyên Đường
+
+pillars:
+  pillar_1:
+    name: "Chữa Gốc — Trị Người"
+    theme: "Triết lý chữa bệnh từ gốc của Đông y gia truyền"
+    topics:
+      - "Chữa bệnh phải chữa từ gốc, không chỉ trị triệu chứng"
+      - "Mối liên hệ giữa tâm lý, lối sống và bệnh tật"
+      - "Âm dương, ngũ hành trong chẩn đoán và điều trị"
+      - "Sai lầm phổ biến khi tự chữa bệnh"
+    pain_points:
+      - "Uống thuốc Tây nhiều năm không khỏi"
+      - "Chạy chữa khắp nơi không tìm ra nguyên nhân"
+      - "Sợ tác dụng phụ của thuốc Tây dài hạn"
+    target_emotion: "Tin tưởng & Hy vọng"
+
+  pillar_2:
+    name: "Ca Bệnh Thực Tế"
+    theme: "Câu chuyện hồi phục thật từ phòng khám"
+    topics:
+      - "Y án tiêu biểu (mất ngủ, xương khớp, sinh lý, tiêu hoá)"
+      - "Hành trình từ tuyệt vọng đến hồi phục"
+      - "Chẩn đoán bất ngờ, gốc bệnh không nằm ở chỗ tưởng"
+      - "Bệnh nhân nước ngoài tin tưởng Đông y Việt Nam"
+    pain_points:
+      - "Mất ngủ triền miên, kiệt sức"
+      - "Đau xương khớp ảnh hưởng sinh hoạt hàng ngày"
+      - "Hiếm muộn, suy giảm sinh lý gây áp lực tinh thần"
+    target_emotion: "Đồng cảm & Truyền cảm hứng"
+
+  pillar_3:
+    name: "Kiến Thức Đông Y Đời Thường"
+    theme: "Giáo dục sức khoẻ bằng lăng kính Đông y"
+    topics:
+      - "Thói quen hàng ngày đang tàn phá sức khoẻ"
+      - "Canh bổ dưỡng sinh, trà thảo dược, bài thuốc dân gian"
+      - "Vị thuốc quanh ta: gừng, nghệ, hoàng kỳ..."
+      - "Bóc trần kiến thức sai lệch về sức khoẻ trên mạng"
+    pain_points:
+      - "Nghe theo mẹo chữa bệnh lung tung trên mạng"
+      - "Không biết ăn gì, kiêng gì cho đúng"
+      - "Lạm dụng thực phẩm chức năng vô tội vạ"
+    target_emotion: "Giác ngộ & Biết ơn"
+
+  pillar_4:
+    name: "Di Sản & Uy Tín"
+    theme: "Lịch sử 200 năm, 8 đời gia truyền, được Bác Hồ thăm"
+    topics:
+      - "Câu chuyện dòng họ Bùi và truyền thống y đức"
+      - "Ý nghĩa 'Trọng Đức – Nguyên Tâm'"
+      - "Hành trình kế thừa và đổi mới từ lương y Bùi Xuân Bổng đến BS Bùi Đức Trọng"
+      - "Đông y Việt Nam vươn ra quốc tế"
+    pain_points:
+      - "Khó phân biệt thầy thuốc giỏi và lang băm"
+      - "Nghi ngờ về hiệu quả của Đông y"
+      - "Không biết chọn nhà thuốc uy tín"
+    target_emotion: "Kính trọng & Tin cậy"
+
+  pillar_5:
+    name: "Sức Khoẻ & Phong Cách Sống"
+    theme: "Sống khoẻ, sống lâu theo triết lý Đông y"
+    topics:
+      - "Dưỡng sinh theo mùa, theo thể trạng"
+      - "Làm đẹp tự nhiên bằng thảo dược"
+      - "Quản lý cảm xúc, giữ gìn tinh thần để giữ sức khoẻ"
+      - "Sản phẩm hỗ trợ sức khoẻ từ Đức Nguyên Đường"
+    pain_points:
+      - "Da kém, nám, tàn nhang do nội tiết"
+      - "Thừa cân, khó giảm cân bền vững"
+      - "Muốn dưỡng nhan tự nhiên, không phẫu thuật"
+    target_emotion: "Tự chủ & Tươi trẻ"
+
+rotation_rules:
+  weekly:
+    - "Mỗi tuần ít nhất 3 pillars khác nhau"
+    - "Pillar 2 (Ca bệnh) nên xuất hiện ít nhất 2 lần/tuần"
+  monthly:
+    - "Tất cả 5 pillars phải appear ít nhất 2 lần/tháng"
+    - "Pillar 4 (Di sản) ít nhất 1 lần/tháng để nhắc uy tín"

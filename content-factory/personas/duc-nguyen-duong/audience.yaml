@@ -1,0 +1,35 @@
+# Persona Pack — Đức Nguyên Đường — Target Audience
+# Version: v1.0
+# Created: 2026-04-10
+
+demographics:
+  age_range: "30-55"
+  gender: "55% female, 45% male"
+  location: "Vietnam (chủ yếu Hà Nội, miền Bắc, + bệnh nhân nước ngoài)"
+  income: "10-50 triệu/tháng"
+  education: "THPT trở lên"
+  occupation:
+    - "Nhân viên văn phòng"
+    - "Nội trợ"
+    - "Tiểu thương, kinh doanh nhỏ"
+    - "Người trung niên nghỉ hưu sớm"
+    - "Việt kiều, người Việt ở nước ngoài"
+
+psychographics:
+  health_concern: "Lo lắng về sức khoẻ lâu dài, sợ tác dụng phụ thuốc Tây"
+  trust_factor: "Tin tưởng y học cổ truyền, đặc biệt khi có uy tín gia truyền lâu đời"
+  frustration: "Chạy chữa nhiều nơi không khỏi, mệt mỏi với cảm giác bị 'khám xong cho thuốc rồi thôi'"
+  desire: "Tìm được thầy thuốc tận tâm, chữa tận gốc, giải thích rõ ràng"
+  consumption: "Facebook heavy user, đọc bài dạng dài, thích câu chuyện thật hơn quảng cáo"
+
+engagement_patterns:
+  format: "Long-form posts (1200-1500 words)"
+  platform: "Facebook primary (Fanpage + Profile BS Bùi Đức Trọng)"
+  reading_time: "5-7 minutes"
+  peak_hours: "6-8 AM, 12-1 PM, 8-10 PM"
+
+trigger_words:
+  pain: ["mất ngủ", "đau khớp", "kiệt sức", "hiếm muộn", "dạ dày", "lo âu", "trầm cảm", "nám da"]
+  desire: ["khoẻ mạnh", "ngủ ngon", "có con", "hết đau", "trẻ đẹp tự nhiên", "tìm được thầy giỏi"]
+  curiosity: ["gốc bệnh", "bài thuốc gia truyền", "Bác Hồ thăm", "8 đời", "200 năm", "Đông y chữa được"]
+  trust: ["gia truyền", "y án thật", "bệnh nhân khỏi", "bác sĩ giải thích", "chữa từ gốc"]

@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "aa3bf21fa1a322eb",
+    "type": "split",
+    "children": [
+      {
+        "id": "e4e7b1b190069c4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cf63900caafca6b7",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "2d4fe5e7f9311dce",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bf052660d06a436f",
+    "type": "split",
+    "children": [
+      {
+        "id": "0e5f1b4e07aaf43c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "68fca39814066a58",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cccbc2c59392e546",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e2848e6d6e159eec",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8874cc08269547be",
+    "type": "split",
+    "children": [
+      {
+        "id": "2c1c13c700b87a70",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e5c4e1e2a567b7d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "025d2d07aa62d520",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "084eb5057614713f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3c2caf1a80fb69a8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "61407e49715d5230",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "audio-recorder:Start/stop recording": false
+    }
+  },
+  "active": "68fca39814066a58",
+  "lastOpenFiles": [
+    "00-Inbox/Recording (2).m4a",
+    "00-Inbox/Ghi-am-2026-04-19-1149.md",
+    "00-Inbox/Untitled.md",
+    "01-Atomic/Data-Points/raw-untitled-2026-04-18.md",
+    "01-Atomic/Stories/story-untitled-2026-04-18.md",
+    "Recording 20260418204017.m4a",
+    "01-Atomic/Guides/Transcription-Global-Instructions.md",
+    "01-Atomic/Guides",
+    "00-Inbox/2026-04-18_tiktok-ngu-trua-bao-lau-la-du.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-tram-cam-sau-sinh.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-thoat-khoi-phu-thuoc-thuoc-tay-tram-cam.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-su-that-tac-dung-phu-dong-y.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-sinh-ly-nam-tuoi-30-lo-lang-kep.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-nhuc-thung-dung-nhan-sam-sa-mac.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-ngai-giao-tiep-bao-hieu-tram-cam.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-huyet-an-mien-tri-mat-ngu.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-giai-ao-ky-tu.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-duc-nguyen-dinh-tri-mat-ngu-stress.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-duc-nguyen-bao-duong-va-suc-khoe-sinh-san.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-duc-nguyen-bao-duong-giai-phap-hanh-phuc.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-dong-y-chan-chinh-va-thuoc-gia.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-canh-bao-thuoc-sinh-ly-cap-toc.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-ba-kich-tim-va-cac-vi-thuoc-nam.md",
+    "00-Inbox/_processed/2026-04-18_tiktok-4-thoi-quen-gay-vo-sinh-nam.md",
+    "01-Atomic/Concepts/ba-kich-tim.md",
+    "01-Atomic/Concepts/nhuc-thung-dung.md",
+    "01-Atomic/Concepts/duc-nguyen-bao-duong.md",
+    "01-Atomic/Concepts/duc-nguyen-dinh-tri.md",
+    "01-Atomic/Tips",
+    "00-Inbox/_processed"
+  ]
+}

@@ -1,0 +1,110 @@
+# Persona Pack — Đức Nguyên Đường — Profile
+# Version: v1.0
+# Created: 2026-04-10
+
+brand:
+  name: "Đức Nguyên Đường"
+  full_name: "Nhà Thuốc Đông Y Gia Truyền Đức Nguyên Đường"
+  tagline: "Trọng Đức – Nguyên Tâm"
+  slogan: "Đức còn — Nguyên sáng — Đường mãi rộng"
+  name_meaning:
+    duc: "Lấy đức làm gốc"
+    nguyen: "Nguyên bản, thuần khiết, chân thực"
+    duong: "Con đường sáng — tinh hoa học thuật"
+  founded: "Hơn 200 năm lịch sử, 8 đời kế thừa"
+  origin: "Xã Hải Bắc, huyện Hải Hậu, tỉnh Nam Định"
+  origin_context: "Gia đình Công giáo truyền thống vùng biển, kết hợp tinh thần bác ái với đạo lý Đông y"
+  history_highlight: "Năm 1955, cụ Bùi Xuân Bổng (đời 5) ra Hà Nội tìm con trai hoạt động cách mạng, mang y thuật gia truyền hành nghề, mở nhà thuốc Đức Nguyên Đường tại 41 Phủ Doãn. Đêm 30 Tết 1960, Chủ tịch Hồ Chí Minh đến thăm và chúc Tết — là cơ sở Đông y duy nhất tại Việt Nam nhận vinh dự này."
+  brand_history_ref: "brand-history.md"
+  industry: "Y học cổ truyền (Đông y)"
+  website: "https://ducnguyenduong.com"
+
+founder:
+  name: "Bác sĩ Bùi Đức Trọng"
+  title: "Truyền nhân đời thứ 8 dòng họ Bùi"
+  education: "Tốt nghiệp Học viện Y học Cổ truyền Việt Nam"
+  early_training: "Từ nhỏ đọc y thư cổ, lớp 8 biết bốc thuốc theo đơn, lớp 12 biết khám một số bệnh"
+  experience: "Hơn 20 năm kinh nghiệm khám và điều trị bằng y học cổ truyền"
+  approach: "Kết hợp bài thuốc gia truyền lâu đời với phương pháp điều trị hiện đại (dùng thuốc + châm cứu, bấm huyệt)"
+  philosophy: "Chữa bệnh phải chữa từ gốc, trị người chứ không chỉ trị triệu chứng"
+  treatment_principles:
+    - "Chữa đúng gốc — khỏi bệnh"
+    - "Phương thức đơn giản dễ áp dụng"
+    - "Thời gian điều trị nhanh nhất có thể"
+    - "Chi phí hợp lý để nhiều người tiếp cận"
+  facebook:
+    - "https://www.facebook.com/ductrong.bui.75"
+    - "https://www.facebook.com/buiductrong.hiemmuon"
+  visual_guidelines:
+    - "LUÔN LUÔN sử dụng phong cách lịch lãm, sang trọng (vest) thay vì áo blouse trắng khi tạo ảnh chân dung hoặc đời thường cho bác sĩ."
+    - "Trang phục chuẩn: Bộ vest (Suit) màu xanh đen navy sọc caro mờ, áo sơ mi trắng bên trong, cà vạt màu xám có hoạ tiết chấm bi nhỏ."
+    - "Diện mạo: Bác sĩ nam người Việt Nam (khoảng 40 tuổi), mái tóc đen hất mái cắt ngắn gọn gàng."
+    - "Thần thái: Tự tin, đĩnh đạc, ánh mắt nhìn thẳng sáng ngời, nụ cười nhẹ nhàng chuyên nghiệp chuẩn y đức."
+
+ancestors:
+  doi_5:
+    name: "Lương y Bùi Xuân Bổng"
+    role: "Người mở nhà thuốc Đức Nguyên Đường tại Hà Nội"
+    quote: "Chữa bệnh mà không có đức thì thuốc hay mấy cũng vô nghĩa."
+  doi_7:
+    name: "Lương y Bùi Mạnh Đạt"
+    role: "Người gác đền gia phả y thuật, hệ thống hoá bài thuốc gia truyền"
+
+location:
+  address: "Số 5, Dãy A38, Khu Geleximco A, Phường Tây Mỗ, Quận Nam Từ Liêm, Hà Nội"
+  hours: "08:00 - 17:30 (Thứ Hai - Thứ Bảy)"
+  hotline:
+    - "0975.863.355"
+    - "0984.292.365"
+
+specialties:
+  primary:
+    - "Mất ngủ, suy nhược thần kinh, rối loạn lo âu, trầm cảm"
+    - "Rối loạn tiền đình"
+    - "Bệnh xương khớp (thoát vị đĩa đệm, thoái hoá khớp, gout)"
+    - "Sinh lý nam nữ, hiếm muộn, vô sinh"
+    - "Rối loạn cương dương, xuất tinh sớm"
+    - "Bệnh tiêu hoá (viêm loét dạ dày, trào ngược, viêm đại tràng)"
+  secondary:
+    - "Làm đẹp tự nhiên (nám da, tàn nhang, viêm da, mụn trứng cá)"
+    - "Dưỡng nhan, bổ khí huyết"
+    - "Tiêu mỡ, giảm cân bằng thảo dược"
+    - "Khám Đông y từ xa cho bệnh nhân nước ngoài"
+
+products:
+  thuoc_dieu_tri: "Thuốc bốc theo đơn, bài thuốc gia truyền"
+  thuc_pham_chuc_nang:
+    - name: "Đức Nguyên Bảo Dương"
+      description: "Hỗ trợ bổ thận, tráng dương, tăng cường sinh lý nam giới"
+      target: "Nam giới suy giảm sinh lý, thận hư yếu"
+    - name: "Đức Nguyên Bảo Dương Plus"
+      description: "Phiên bản nâng cao của Bảo Dương"
+      target: "Nam giới cần hỗ trợ sinh lý mạnh hơn"
+    - name: "Đức Nguyên Ngọc Linh"
+      description: "Hỗ trợ bổ huyết, điều hoà kinh nguyệt, cải thiện nội tiết tố nữ"
+      target: "Phụ nữ rối loạn kinh nguyệt, suy giảm nội tiết"
+    - name: "Đức Nguyên Trường Xuân"
+      description: "Hỗ trợ sức khoẻ tổng quát"
+      target: "Người cần bồi bổ sức khoẻ"
+  other:
+    - "Canh bổ dưỡng"
+    - "Rượu thuốc"
+    - "Trà thảo dược"
+    - "Thiết bị y tế"
+
+differentiators:
+  - "Nhà thuốc Đông y gia truyền hơn 200 năm, 8 đời kế thừa"
+  - "Cơ sở Đông y duy nhất tại Việt Nam được Bác Hồ đến thăm (1960)"
+  - "Gia đình Công giáo kết hợp tinh thần bác ái với đạo lý Đông y — bản sắc độc nhất"
+  - "Triết lý 'Trọng Đức – Nguyên Tâm': lấy y đức làm gốc"
+  - "Kết hợp bài thuốc gia truyền + y học hiện đại"
+  - "Chữa từ gốc bệnh, không chỉ trị triệu chứng"
+  - "Phục vụ cả bệnh nhân nước ngoài (khám từ xa)"
+
+core_values:
+  - "Lấy đức làm đầu"
+  - "Lấy tâm làm gốc"
+  - "Coi người bệnh như người nhà"
+  - "Coi nghề thuốc là đạo nghề — không phải thương mại"
+  - "Tôn trọng sự sống"
+  - "Khiêm nhường — phụng sự — yêu thương"
